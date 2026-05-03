@@ -1,0 +1,48 @@
+FATF Recommendation 10 - Customer Due Diligence:
+Financial institutions should be prohibited from keeping anonymous accounts.
+Institutions must identify and verify customer identity using reliable documents.
+Enhanced due diligence must be applied for high-risk customers including PEPs.
+Beneficial ownership must be identified for legal entities and arrangements.
+
+FATF Recommendation 16 - Wire Transfers:
+Financial institutions must include originator and beneficiary information in wire transfers.
+Transfers above USD 1000 require full originator name, account number, and address.
+Beneficiary institutions must identify transfers lacking required information.
+Correspondent banks must verify that required information accompanies transfers.
+
+FATF Recommendation 20 - Suspicious Transaction Reporting:
+Financial institutions must report suspicious transactions to the FIU regardless of amount.
+Tipping off the customer about an STR filing is prohibited.
+Attempted transactions must also be reported if suspicious.
+Good faith STR reporting provides legal protection to reporting institutions.
+
+FATF Recommendation 1 - Risk Based Approach:
+Countries must identify, assess and understand money laundering and terrorist financing risks.
+Enhanced measures must apply to higher risk scenarios.
+Simplified measures may apply to lower risk scenarios.
+All financial institutions must conduct enterprise-wide risk assessments.
+
+Structuring / Smurfing:
+Breaking large cash amounts into smaller transactions to avoid CTR reporting threshold.
+In India the threshold is INR 10 lakhs, in USA it is USD 10,000.
+Multiple deposits just below threshold over short periods is a red flag.
+Structuring is a criminal offence under PMLA 2002 in India.
+
+RBI AML Guidelines - KYC Norms:
+All banks must complete KYC for accounts above INR 50,000 transactions.
+Periodic KYC update is mandatory - high risk every 2 years, medium every 8 years, low every 10 years.
+Video KYC is permitted for digital onboarding under RBI circular 2020.
+Non-cooperative customers for KYC must have accounts frozen after due notice.
+
+RBI AML Guidelines - Cash Transaction Reports:
+Banks must file CTR for cash transactions above INR 10 lakhs with FIU-IND.
+CTR must be filed within 15 days of the end of the month.
+Suspicious Transaction Reports must be filed within 7 days of suspicion.
+All STRs go to FIU-IND - Financial Intelligence Unit India.
+
+PMLA 2002 - Prevention of Money Laundering Act India:
+Three stages of money laundering - placement, layering, integration.
+Predicate offences under PMLA include drug trafficking, corruption, fraud, terrorism financing.
+Enforcement Directorate investigates PMLA offences in India.
+Minimum punishment is 3 years, maximum 7 years rigorous imprisonment.
+Proceeds of crime are liable for attachment and confiscation.
